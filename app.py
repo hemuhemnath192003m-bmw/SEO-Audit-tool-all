@@ -466,19 +466,19 @@ if __name__ == '__main__':
     debug = os.environ.get('FLASK_DEBUG', 'true').lower() == 'true'
     
     print(f"""
-    ╔══════════════════════════════════════════════╗
-    ║       🔍 SEO Audit Tool v2.0.0               ║
-    ║                                              ║
-    ║   Server running at:                         ║
-    ║   http://localhost:{port}                       ║
-    ║                                              ║
-    ║   API Endpoints:                             ║
-    ║   POST /api/analyze    - Full SEO audit      ║
-    ║   POST /api/compare    - Compare URLs        ║
-    ║   POST /api/screenshot - Page screenshot     ║
-    ║   GET  /api/history    - Scan history        ║
-    ║   GET  /api/health     - Health check        ║
-    ╚══════════════════════════════════════════════╝
+    ================================================
+    |       SEO Audit Tool v2.0.0                  |
+    |                                              |
+    |   Server running at:                         |
+    |   http://localhost:{port}                       |
+    |                                              |
+    |   API Endpoints:                             |
+    |   POST /api/analyze    - Full SEO audit      |
+    |   POST /api/compare    - Compare URLs        |
+    |   POST /api/screenshot - Page screenshot     |
+    |   GET  /api/history    - Scan history        |
+    |   GET  /api/health     - Health check        |
+    ================================================
     """)
     
     app.run(host='0.0.0.0', port=port, debug=debug)
